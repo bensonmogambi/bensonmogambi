@@ -87,6 +87,15 @@ Name | Tools
 
 <br/>
 
+
+## 📊 GitHub Stats
+
+![Benson's GitHub stats](https://github-readme-stats.vercel.app/api?username=BensonMogambi&show_icons=true&theme=github_dark)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=BensonMogambi&layout=compact&theme=github_dark)
+
+
+
 <!---
 bensonmogambi/bensonmogambi is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
