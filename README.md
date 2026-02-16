@@ -80,7 +80,7 @@ Name | Tools
 
 <br/>
 
- <b>Note:</b> The top languages shown here is just a measure of what i have posted here on Github and not my actual skill level.
+ <b>Note:</b> The top languages shown here is just a measure of what I have posted here on Github and not my actual skill level.
 
 
 <br/>
