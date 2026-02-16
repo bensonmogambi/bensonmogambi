@@ -75,9 +75,7 @@ Name | Tools
  <br>
  
  
- ## Stats.
- <p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bensonmogambi&layout=compact&theme=dark&hide_border=false" /></p>
-<p><img align="center" src="https://github-readme-stats.vercel.app/api?username=bensonmogambi&show_icons=true&include_all_commits=true&count_private=true&layout=compact&theme=dark&hide_border=false&border_radius=2&hide=contribs" alt="Benson Mogambi's github stats" /></p>
+
 
 
 <br/>
@@ -87,12 +85,6 @@ Name | Tools
 
 <br/>
 
-
-## 📊 GitHub Stats
-
-![Benson's GitHub stats](https://github-readme-stats.vercel.app/api?username=BensonMogambi&show_icons=true&theme=github_dark)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=BensonMogambi&layout=compact&theme=github_dark)
 
 
 
