@@ -1,95 +1,223 @@
+<h1 align="center">Hi 👋, I'm Benson Mogambi</h1>
 
-<h1 align="center">Hi 👋, I am Benson Mogambi </h1>
-<h3 align="center">A Passionate Full-stack Software Developer from Kenya.</h3> 
-<img align= "right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/media/320984a9ca58b3c73274c9259ecf6de8.gif">
+<h3 align="center">
+Full-Stack Software Engineer | Cybersecurity Engineer & Trainer
+</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=bensonmogambi&label=Profile%20views&color=0e75b6&style=flat" alt="bensonmogambi" /> </p>
+<p align="center">
+I build secure, scalable, and production-ready software that solves real-world problems.
+</p>
 
-- 🔭 I’m currently working on **Projects with java, JavaScript, HTML, CSS and Python[Django]**
-
-- 🌱 I’m also learning **Dynamic Programming and Artificial Intelligence for Robotics**
-
-- 💬 Ask me about **Cross platform Mobile App Development**
-
-- 📫 How to reach me **[mogambibenson2@gmail.com](mailto:mogambibenson2@gmail.com)**
-
-- ⚡ Fun fact **I completed the ALX Software Engineering Programme and am advancing in AI for Robotics (Udacity).**
-
-- 🔭 **I am open to work.**
- 
- ## 🔗 Links
-[![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=app-store&logoColor=white)](https://developers.google.com/profile/u//dashboard)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/benson-mogambi-a5b201213)
-
-
-
-
-### 🛠 Tools and Framework
-
-Name | Tools
---- | --- 
-**Design**  |  ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6)
-**Languages**  |  ![Python](https://img.shields.io/badge/python-3776AB.svg?style=for-the-badge&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/django-092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" /> <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" /> ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-**Frameworks, Platforms and Libraries** | ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" /> <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" /> ![Express](https://img.shields.io/badge/Express-000?style=for-the-badge&logo=express&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-**Databases**  | ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-**CI/CD & Hosting**   | ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white)
-</p> 
-
-<hr>
-
-### 👔 Soft skills
-
-✅ Collaborative teamwork and cross‑functional communication.
-
-✅ Strong leadership and mentorship abilities.
-
-✅ Problem‑solving and critical thinking under pressure.
-
-✅ Adaptability across diverse projects and environments.
-
-✅ Creativity and innovation in solution design.
-
-✅ Empathy and community engagement.
-
-✅ Effective time management and meeting tight deadlines.
-
-<hr>
-
-## ❤ Views and Followers.
-
-<a href="https://github.com/bensonmogambi/github-profile-views-counter">
-    <img src="https://komarev.com/ghpvc/?username=bensonmogambi">
+<p align="center">
+<a href="https://www.linkedin.com/in/benson-mogambi-a5b201213">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="https://github.com/bensonmogambi?tab=followers"><img src="https://img.shields.io/github/followers/bensonmogambi?label=Followers&style=social" alt="GitHub Badge"></a>
 
+<a href="mailto:mogambibenson2@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-![](https://media0.giphy.com/media/3otPorWLQJq5GmHRtu/giphy.gif)
+<a href="https://github.com/bensonmogambi">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
 
-[![Benson's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=bensonmogambi&theme=react-dark)](https://github.com/bensonmogambi)
+</p>
 
+---
 
-![Visitor Count](https://komarev.com/ghpvc/?username=bensonmogambi&color=blue&style=for-the-badge)
+# 👨‍💻 About Me
 
+I'm a **Full-Stack Software Engineer** from **Nairobi, Kenya** with over **3 years of experience** building scalable web applications across healthcare, fintech, transport, and community finance.
 
+I enjoy solving real-world problems through clean architecture, secure systems, and intuitive user experiences.
 
- <br>
- 
- 
+Alongside software engineering, I teach **Cybersecurity**, helping students develop practical skills in Linux, networking, ethical hacking, and web security.
 
+---
 
+## 🚀 Currently
 
-<br/>
+- 🔭 Building production-ready MERN Stack applications
+- 🌱 Learning advanced system design and cloud technologies
+- 👨‍🏫 Teaching Cybersecurity (Networking, Linux & Ethical Hacking)
+- 🤝 Open to Full-Stack, Backend, Cybersecurity and ICT opportunities
 
- <b>Note:</b> The top languages shown here is just a measure of what I have posted here on Github and not my actual skill level.
+---
 
+# 🛠 Tech Stack
 
-<br/>
+## Languages
 
+<p>
+<img src="https://skillicons.dev/icons?i=python,javascript,typescript,c,html,css" />
+</p>
 
+## Frontend
 
+<p>
+<img src="https://skillicons.dev/icons?i=react,vite,bootstrap" />
+</p>
 
-<!---
-bensonmogambi/bensonmogambi is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
-.
+## Backend
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,django" />
+</p>
+
+## Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres" />
+</p>
+
+## DevOps & Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,linux,docker,aws,vercel,vscode" />
+</p>
+
+---
+
+# ⭐ Featured Projects
+
+## 🏥 PharmaPOS
+
+Production-ready Pharmacy Management System currently deployed at **Derman Pharmacy (Ndwaru Branch).**
+
+### Features
+
+- Point of Sale (POS)
+- Inventory Management
+- Sales Analytics
+- Customer Management
+- Batch Tracking
+- Revenue Dashboard
+- Modular Architecture
+
+### Tech Stack
+
+React • Node.js • Express • MongoDB • Vite
+
+🔗 **Live Demo**
+
+https://derman-pos-app.vercel.app
+
+---
+
+## 💰 Chama OS
+
+A modern digital platform for Kenyan chama groups to manage savings, investments, loans and governance.
+
+### Features
+
+- Merry-go-round Management
+- Contributions
+- Loans
+- Investment Tracking
+- Credit Scoring
+- Community Voting
+- Diaspora Support
+- Analytics Dashboard
+
+### Tech Stack
+
+React • Node.js • Express • MongoDB • JWT Authentication
+
+---
+
+## 🚌 Bus Ticket Booking Platform
+
+Enterprise transport management platform built using Django.
+
+### Features
+
+- Online Booking
+- Google Maps Integration
+- M-Pesa Payments
+- Receipt Verification
+- Real-time Route Tracking
+- Reservation Management
+
+### Tech Stack
+
+Python • Django • MySQL • Google Maps API • M-Pesa Daraja API
+
+---
+
+# 💼 Professional Experience
+
+✔ Full-Stack Software Engineer — **Solfa Tech**
+
+✔ Software Engineer — **Ciriz Digital Services**
+
+✔ Cybersecurity Trainer — **GoldenTech College**
+
+✔ Machine Learning Engineer — **Omdena**
+
+✔ Software Developer Intern — **Kenya National Library Service**
+
+---
+
+# 🏆 Certifications
+
+🎓 ALX Africa — Software Engineering
+
+🎓 eMobilis Technology Institute — Python/Django Web Development
+
+🎓 Cybersecurity Training & Practical Labs
+
+---
+
+# 📊 GitHub Stats
+
+<p align="center">
+
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=bensonmogambi&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bensonmogambi&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=bensonmogambi&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+# 📈 Contribution Graph
+
+[![Benson's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=bensonmogambi&theme=tokyo-night)](https://github.com/bensonmogambi)
+
+---
+
+# 📫 Connect With Me
+
+<p align="left">
+
+<a href="mailto:mogambibenson2@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/benson-mogambi-a5b201213">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="https://github.com/bensonmogambi">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+</p>
+
+---
+
+<p align="center">
+
+<img src="https://komarev.com/ghpvc/?username=bensonmogambi&style=for-the-badge&color=blue" />
+
+</p>
+
+---
+
+> *"Great software isn't just code—it's solving real problems for real people."*
