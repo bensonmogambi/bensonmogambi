@@ -171,8 +171,8 @@ Python • Django • MySQL • Google Maps API • M-Pesa Daraja API
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=bensonmogambi&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bensonmogambi&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="165" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" />
+  <img height="165" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top languages" />
 </p>
 
 <p align="center">
@@ -185,7 +185,7 @@ Python • Django • MySQL • Google Maps API • M-Pesa Daraja API
 
 <p align="center">
   <a href="https://github.com/bensonmogambi">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=bensonmogambi&theme=tokyo-night&hide_border=true&area=true" alt="Benson's GitHub Activity Graph" />
+    <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Benson's GitHub contribution graph" />
   </a>
 </p>
 
