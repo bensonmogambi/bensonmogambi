@@ -27,7 +27,7 @@ I build secure, scalable, and production-ready software that solves real-world p
 
 # 👨‍💻 About Me
 
-I'm a **Full-Stack Software Engineer** from **Nairobi, Kenya** with over **3 + years of experience** building scalable web applications across healthcare, fintech, transport, and community finance.
+I'm a **Full-Stack Software Engineer** from **Nairobi, Kenya** with over **4 + years of experience** building scalable web applications across healthcare, fintech, transport, and community finance.
 
 I enjoy solving real-world problems through clean architecture, secure systems, and intuitive user experiences.
 
