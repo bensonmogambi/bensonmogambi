@@ -27,20 +27,22 @@ I build secure, scalable, and production-ready software that solves real-world p
 
 # 👨‍💻 About Me
 
-I'm a **Full-Stack Software Engineer** from **Nairobi, Kenya** with over **4 + years of experience** building scalable web applications across healthcare, fintech, transport, and community finance.
+I'm a **Full-Stack Software Engineer** from **Nairobi, Kenya** with **4+ years** of experience building web applications across **healthcare, fintech, transport and community finance**, including a pharmacy system running in production today.
 
-I enjoy solving real-world problems through clean architecture, secure systems, and intuitive user experiences.
+I care about clean architecture, secure-by-default systems and interfaces people actually enjoy using.
 
-Alongside software engineering, I teach **Cybersecurity**, helping students develop practical skills in Linux, networking, ethical hacking, and web security.
+Alongside engineering, I teach **Cybersecurity** at GoldenTech College, giving students hands-on skills in Linux, networking, ethical hacking and web security. I'm also studying **Law**, which gives me a practical eye for compliance and data protection in the software I build.
 
 ---
 
 ## 🚀 Currently
 
-- 🔭 Building production-ready MERN Stack applications
-- 🌱 Learning advanced system design and cloud technologies
-- 👨‍🏫 Teaching Cybersecurity (Networking, Linux & Ethical Hacking)
-- 🤝 Open to Full-Stack, Backend, Cybersecurity and ICT opportunities
+- 🔭 Shipping new features to **PharmaPOS**, live at Derman Pharmacy
+- 🌱 Learning **system design**, **Docker** and **AWS**
+- 👨‍🏫 Teaching **Cybersecurity**: networking, Linux and ethical hacking
+- 💬 Ask me about **MERN**, **M-Pesa Daraja** integrations, **POS systems** or getting into cybersecurity
+- 🤝 Open to **Full-Stack, Backend, Cybersecurity and ICT** roles
+- ⚡ Fun fact: I love cycling 🚲
 
 ---
 
