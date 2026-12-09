@@ -168,27 +168,26 @@ Python • Django • MySQL • Google Maps API • M-Pesa Daraja API
 
 ---
 
-# 📊 GitHub Stats
+## 📊 GitHub Stats
 
 <p align="center">
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=bensonmogambi&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bensonmogambi&layout=compact&theme=tokyonight&hide_border=true"/>
-
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=bensonmogambi&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bensonmogambi&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
 <p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=bensonmogambi&theme=tokyonight&hide_border=true"/>
-
+  <img src="https://streak-stats.demolab.com/?user=bensonmogambi&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 ---
 
-# 📈 Contribution Graph
+## 📈 Contribution Graph
 
-[![Benson's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=bensonmogambi&theme=tokyo-night)](https://github.com/bensonmogambi)
+<p align="center">
+  <a href="https://github.com/bensonmogambi">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=bensonmogambi&theme=tokyo-night&hide_border=true&area=true" alt="Benson's GitHub Activity Graph" />
+  </a>
+</p>
 
 ---
 
