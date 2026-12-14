@@ -219,6 +219,7 @@ Python • Django • MySQL • Google Maps API • M-Pesa Daraja API
 
 </p>
 
+
 ---
 
 > *"Great software isn't just code—it's solving real problems for real people."*
